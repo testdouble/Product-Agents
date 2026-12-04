@@ -200,7 +200,7 @@ Say which claims are confirmed and which are inferred. Do not attribute a claim 
 | Wodtke, Castro | Secondhand |
 | Two to five key results, three as the target | Toland's decision |
 | Evil Genie test | Built by Toland for a workshop; thought to originate online, source not identified |
-| Solved-state objective, guardrail as a question, data verifiability, internal customers, product team as default | Toland's practice |
+| Solved-state objective, guardrail as a question, data verifiability, internal customers, product team as default | Practice-based; no external source |
 | One objective per team | Toland's judgment (per team, since an artifact may list several teams' objectives) |
 | Specific recent behavior ranks above general intent when asking customers | Torres, Ladder of Evidence and interview guidance; written for interviews and experiments, applied here by analogy |
 | Self-reports are imperfect; attitudes and behavior differ | Nielsen Norman Group; Jerolmack and Khan, 2014 (the attitudinal fallacy); tempered by MeasuringU, where intentions predict behavior imperfectly but usefully |
