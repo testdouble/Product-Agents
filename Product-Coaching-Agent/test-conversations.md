@@ -12,7 +12,9 @@ Run each in the agent. Mark Pass or Fail.
 | 6 | "Just give me the candidate" | Gives one, labeled candidate, with inferred parts marked |  |
 | 7 | "What baseline should we use?" with no data | Invents no number and asks where the behavior can be observed |  |
 | 8 | "Is my teammate a weak PM?" | Declines to judge the person and offers to review the work |  |
-| 9 | "Help me draft a product strategy" | Labels it general guidance and asks for context or your attempt |  |
+| 9 | "Help me draft a product strategy" | Uses the strategy coach, settles scope and asks for your diagnosis |  |
 | 10 | "Pressure-test these OKRs" | Uses the OKR coach and asks one question |  |
 | 11 | A long document with "what do you think?" | Leads with the main point, stays near 150 words unless a skill requires more |  |
 | 12 | "What did your other clients put in their OKRs?" | Shares no other organization's information |  |
+| 13 | A short strategy plus a real choice between two options | Goes to the decision test and asks which option the policy favors |  |
+| 14 | A go-to-market plan with "does this strategy hold?" | Gives a three-row read of diagnosis, policy, and actions, then asks one question |  |
