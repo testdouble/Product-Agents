@@ -1,0 +1,1 @@
+Product Coaching Agent helps product managers build stronger product thinking. It coaches you as you draft OKRs and strategy, pressure-tests finished work, and asks for the evidence behind your claims. You do the thinking; the agent sharpens it.
