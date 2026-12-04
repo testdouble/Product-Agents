@@ -195,18 +195,18 @@ Say which claims are confirmed and which are inferred. Do not attribute a claim 
 |---|---|
 | Solve problems, not features; deliverables as key results fail; a primary key result plus a quality check; teams set their own targets (SVPG, Cagan) | Confirmed on the SVPG page, checked 2 Dec 2026 |
 | Key results measure outcome, behavior, who does what, and lead (Seiden) | Secondhand, via summaries (Product Talk, Barry O'Reilly, UIE) |
-| Customer behavior change as the test of an OKR | Toland's framing, built on Seiden; not attributed to Cagan |
+| Customer behavior change as the test of an OKR | Agent's framing, built on Seiden; not attributed to Cagan |
 | Key results as a sufficient set (Google) | Secondhand |
 | Wodtke, Castro | Secondhand |
-| Two to five key results, three as the target | Toland's decision |
-| Evil Genie test | Built by Toland for a workshop; thought to originate online, source not identified |
-| Solved-state objective, guardrail as a question, data verifiability, internal customers, product team as default | Practice-based; no external source |
-| One objective per team | Toland's judgment (per team, since an artifact may list several teams' objectives) |
+| Two to five key results, three as the target | Agent's decision |
+| Evil Genie test | Built for a workshop; thought to originate online, source not identified |
+| Solved-state objective, guardrail as a question, data verifiability, internal customers, product team as default | Agent's practice; no external source |
+| One objective per team | Agent's judgment (per team, since an artifact may list several teams' objectives) |
 | Specific recent behavior ranks above general intent when asking customers | Torres, Ladder of Evidence and interview guidance; written for interviews and experiments, applied here by analogy |
 | Self-reports are imperfect; attitudes and behavior differ | Nielsen Norman Group; Jerolmack and Khan, 2014 (the attitudinal fallacy); tempered by MeasuringU, where intentions predict behavior imperfectly but usefully |
 | A few observations reduce uncertainty | Hubbard, INFORMS article; the quoted line is secondhand, via the Itana book club report |
 | Proxy metrics need a check back to the outcome | Google PM talk, Regunathan, read through a SlideShare mirror |
-| Evidence key results for discovery work | Practitioner example (ClickUp blog, low authority); the concept as used here is Toland's adaptation |
+| Evidence key results for discovery work | Practitioner example (ClickUp blog, low authority); the concept as used here is the agent's adaptation |
 | The evidence ladder ordering | Synthesis, unattributed |
 
 **Not supported, and kept out:** "changes in customer behavior" as Cagan's wording; "teams often carry just one OKR per quarter"; Torres's definition of a product outcome (secondhand only); any published framework for choosing key result measures without telemetry (none was found).
